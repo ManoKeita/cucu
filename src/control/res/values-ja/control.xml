@@ -1,0 +1,19 @@
+<resources>
+    <string name="control_name">cucu</string>
+    <string name="control_heading">スマホ操作を、AIにおまかせ。</string>
+    <string name="control_disclosure">Androidのユーザー補助機能を使い、cucuが画面の文字やボタンを読み取り、タップ、スクロール、ドラッグ、文字入力を行います。画面には個人情報が含まれる場合があります。</string>
+    <string name="control_privacy">エージェントモードを有効にすると、操作中の画面の文字がAIモデルに共有されます。スクリーンショット共有は別設定です。どちらも初期状態では無効で、いつでも停止できます。</string>
+    <string name="control_open_settings">ユーザー補助設定を開く</string>
+    <string name="control_settings_error">Androidのユーザー補助設定でcucu Controlを選択してください。</string>
+    <string name="control_enabled">接続済み</string>
+    <string name="control_not_enabled">画面操作を設定</string>
+    <string name="control_show">cucuを表示</string>
+    <string name="control_hide">cucuを非表示</string>
+    <string name="control_open_panel">cucuを開く</string>
+    <string name="control_unavailable">cucuを開けませんでした。Androidのユーザー補助設定を確認してください。</string>
+    <string name="control_model_setup">AIモデルを選ぶ</string>
+    <string name="control_model_ready">%1$s · %2$s</string>
+    <string name="control_access_description">cucuはアプリ内の文字を読み取り、タップ、スクロール、ドラッグ、文字入力を行えます。AIモデルには指示内容と、エージェントモードを有効にした場合は各操作時の画面の文字が送られます。スクリーンショット共有は別設定です。このサービスを無効にすると接続を解除できます。</string>
+    <string name="control_service_label">cucu Control</string>
+    <string name="control_service_summary">指示したときだけアプリを操作</string>
+</resources>
